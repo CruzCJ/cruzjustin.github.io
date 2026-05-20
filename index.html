@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio | Prueba GitHub Pages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado / Nav -->
+    <header>
+        <div class="containerNav">
+            <h1 class="logo">Mi Portafolio</h1>
+            <button id="theme-toggle" class="btn-theme">🌙 Modo Oscuro</button>
+        </div>
+    </header>
+
+    <!-- Sección Principal -->
+    <main class="container">
+        <section class="hero">
+            <h2>¡Hola! Soy Desarrollador Web</h2>
+            <p>Esta es una página de prueba para demostrar el funcionamiento correcto de <strong>GitHub Pages</strong> usando código puro.</p>
+        </section>
+
+        <!-- Tarjetas de Proyectos -->
+        <section class="projects">
+            <h3>Mis Proyectos</h3>
+            <div class="grid">
+                <div class="card">
+                    <h4>Proyecto 1</h4>
+                    <p>Descripción breve de un proyecto increíble que construiste con HTML y CSS.</p>
+                </div>
+                <div class="card">
+                    <h4>Proyecto 2</h4>
+                    <p>Diseño responsivo y código optimizado para navegadores modernos.</p>
+                </div>
+                <div class="card">
+                    <h4>Proyecto 3</h4>
+                    <p>Interactividad avanzada implementada con JavaScript vanilla.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 - Creado para GitHub Pages</p>
+    </footer>
+
+    <!-- Script de JavaScript -->
+    <script>
+        // Un script simple para probar que el JS también funciona
+        const themeToggle = document.getElementById('theme-toggle');
+        
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            
+            if (document.body.classList.contains('dark-mode')) {
+                themeToggle.textContent = '☀️ Modo Claro';
+            } else {
+                themeToggle.textContent = '🌙 Modo Oscuro';
+            }
+        });
+    </script>
+</body>
+</html>
